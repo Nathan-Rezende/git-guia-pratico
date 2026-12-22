@@ -2,6 +2,7 @@
 # 09 - Problemas Comuns no Git
 
 ## 1. Introdução
+Status do documento: Revisado na branch de documentação.
 
 Durante a utilização do Git, alguns problemas podem ocorrer devido a configurações incorretas, conflitos de integração ou dificuldades durante a sincronização dos repositórios.
 
