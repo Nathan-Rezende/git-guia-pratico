@@ -1,4 +1,4 @@
 # Simulação de Conflito
 
-Status: versão inicial.
+Status: atualizado pela main.
 
