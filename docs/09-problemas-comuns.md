@@ -2,6 +2,7 @@
 # 09 - Problemas Comuns no Git
 
 ## 1. Introdução
+Status do documento: Revisado na branch de documentação.
 
 Status do documento: Revisado diretamente na branch principal
 
