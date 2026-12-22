@@ -3,6 +3,8 @@
 
 ## 1. Introdução
 
+Status do documento: Revisado diretamente na branch principal
+
 Durante a utilização do Git, alguns problemas podem ocorrer devido a configurações incorretas, conflitos de integração ou dificuldades durante a sincronização dos repositórios.
 
 Esta documentação apresenta situações comuns e possíveis soluções.
