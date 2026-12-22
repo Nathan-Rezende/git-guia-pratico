@@ -189,3 +189,76 @@ Compreender suas diferenças ajuda a manter o histórico organizado e reduz prob
 - [Git Documentation - git push](https://git-scm.com/docs/git-push)
 - [Git Documentation - git fetch](https://git-scm.com/docs/git-fetch)
 - [Git Documentation - git pull](https://git-scm.com/docs/git-pull)
+
+
+
+## 12. Exemplo prático de sincronização
+
+Imagine que outro colaborador realizou uma alteração no repositório remoto e enviou um novo commit para a branch `main`.
+
+Para atualizar o repositório local, podemos seguir estas etapas.
+
+### 12.1 Buscando atualizações
+
+```bash
+git fetch origin
+```
+
+O comando consulta o repositório remoto e atualiza as referências das branches remotas.
+
+### 12.2 Verificando alterações disponíveis
+
+```bash
+git branch -r
+```
+
+Para visualizar commits presentes no remoto, mas ainda ausentes na branch local:
+
+```bash
+git log --oneline main..origin/main
+```
+
+Também podemos comparar os arquivos:
+
+```bash
+git diff main origin/main
+```
+
+### 12.3 Integrando as alterações
+
+Após analisar as modificações, podemos integrá-las:
+
+```bash
+git merge origin/main
+```
+
+Esse comando integra as alterações da referência remota à branch local atual.
+
+### 12.4 Utilizando git pull
+
+Uma alternativa para buscar e integrar as alterações em uma única operação é:
+
+```bash
+git pull origin main
+```
+
+Esse comando combina a busca de atualizações com a integração à branch atual.
+
+### 12.5 Resumo do processo
+
+```text
+git fetch origin
+       |
+       v
+Verificar alterações remotas
+       |
+       v
+Analisar diferenças
+       |
+       v
+Integrar com git merge
+```
+
+Outra possibilidade é utilizar diretamente o git pull, que realiza a busca e a integração.
+
+Esse fluxo permite acompanhar as atualizações remotas antes de incorporá-las ao desenvolvimento local.
